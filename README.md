@@ -1,9 +1,10 @@
-# HelloWorld Java Program
 
-## Source Code
-This program is written in Java.
+# HelloWorld Java Program
 
 ## Output
 
 ```text
 Hello World!
+Hello Miss Divya
+```
+
